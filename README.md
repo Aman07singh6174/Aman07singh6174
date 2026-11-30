@@ -187,8 +187,8 @@ I'm a Computer Science and Engineering student interested in cybersecurity, netw
 ## 📄 Resume
 
 <p>
-  <a href="https://drive.google.com/file/d/1r0Yz-NVrqn6fBaOj64VVeO91HrQRugTb/view?usp=sharing">
-    <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Resume"/>
+  <a href="https://drive.google.com/file/d/1GjaVAvAQIeBIlaGc2C3ufPzYNHf4N9QO/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/Watch_Project_Video-Google_Drive-blue?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch Project Video"/>
   </a>
 </p>
 

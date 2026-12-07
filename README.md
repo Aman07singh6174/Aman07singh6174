@@ -37,51 +37,97 @@ I'm a Computer Science and Engineering student interested in cybersecurity, netw
 
 ### Programming Languages
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <a href="https://en.cppreference.com/w/c">
+    <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
+  </a>
+  <a href="https://isocpp.org/">
+    <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  </a>
+  <a href="https://dev.java/">
+    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  </a>
 </p>
 
 ### Web Development
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <a href="https://html.spec.whatwg.org/">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  </a>
+  <a href="https://www.w3.org/Style/CSS/">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  </a>
 </p>
 
 ### Backend & Databases
 <p>
-  <img src="https://img.shields.io/badge/Java_Backend-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js_Basic-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  <a href="https://dev.java/">
+    <img src="https://img.shields.io/badge/Java_Backend-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  </a>
+  <a href="https://spring.io/projects/spring-boot">
+    <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  </a>
+  <a href="https://nodejs.org/">
+    <img src="https://img.shields.io/badge/Node.js_Basic-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  </a>
+  <a href="https://www.mongodb.com/">
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+  </a>
+  <a href="https://www.sqlite.org/">
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  </a>
 </p>
 
 ### Cybersecurity & Networking
-- Network security and networking fundamentals
-- Web security and vulnerability assessment
-- Phishing website detection
-- Password security and strength analysis
-- Cybersecurity concepts and security assessment
+- <a href="https://www.cloudflare.com/learning/network-layer/what-is-network-security/">Network Security</a> and <a href="https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/">Networking Fundamentals</a>
+- <a href="https://owasp.org/www-project-top-ten/">Web Security</a> and <a href="https://portswigger.net/web-security">Vulnerability Assessment</a>
+- <a href="https://owasp.org/www-community/attacks/Phishing">Phishing Website Detection</a>
+- <a href="https://pages.nist.gov/800-63-4/sp800-63b.html">Password Security</a> and Strength Analysis
+- <a href="https://www.nist.gov/cyberframework">Cybersecurity Concepts</a> and Security Assessment
 
 ### Operating Systems & Tools
 <p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=flat-square&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Red_Hat_Linux-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+  <a href="https://www.kali.org/">
+    <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
+  </a>
+  <a href="https://parrotsec.org/">
+    <img src="https://img.shields.io/badge/Parrot_OS-15AABF?style=flat-square&logo=linux&logoColor=white"/>
+  </a>
+  <a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux">
+    <img src="https://img.shields.io/badge/Red_Hat_Linux-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  </a>
+  <a href="https://spring.io/tools">
+    <img src="https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+  </a>
 </p>
-
 ---
+
 
 ## 🚀 Projects
 

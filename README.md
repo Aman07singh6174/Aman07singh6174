@@ -196,7 +196,8 @@ I'm a Computer Science and Engineering student interested in cybersecurity, netw
 
 ## 🤝 Connect With Me
 
-<p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/aman-singh-76761030a/">
     <img src="https://img.shields.io/badge/LinkedIn-Aman_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -209,6 +210,9 @@ I'm a Computer Science and Engineering student interested in cybersecurity, netw
   <a href="https://www.instagram.com/official_rajput_6174">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
+  <a href="https://www.naukri.com/mnjuser/profile">
+    <img src="https://img.shields.io/badge/Naukri-My_Profile-2D9CDB?style=for-the-badge&logo=naukri&logoColor=white" alt="Naukri"/>
+  </a>
 </p>
 
 ---
@@ -216,3 +220,4 @@ I'm a Computer Science and Engineering student interested in cybersecurity, netw
 <p align="center">
   <i>Learning by building, improving through practice, and exploring cybersecurity one project at a time.</i>
 </p>
+
